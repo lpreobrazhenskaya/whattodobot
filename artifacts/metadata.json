@@ -1,0 +1,65 @@
+{
+  "label_counts": {
+    "opt": 7,
+    "opt_ostatki": 5,
+    "not_opt": 4,
+    "opt_price": 4
+  },
+  "val_macro_f1": 1.0,
+  "report": {
+    "not_opt": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1-score": 1.0,
+      "support": 1.0
+    },
+    "opt": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1-score": 1.0,
+      "support": 2.0
+    },
+    "opt_ostatki": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1-score": 1.0,
+      "support": 1.0
+    },
+    "opt_price": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1-score": 1.0,
+      "support": 1.0
+    },
+    "accuracy": 1.0,
+    "macro avg": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1-score": 1.0,
+      "support": 5.0
+    },
+    "weighted avg": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1-score": 1.0,
+      "support": 5.0
+    }
+  },
+  "config": {
+    "text_max_features": 300000,
+    "text_ngram_range": [
+      1,
+      5
+    ],
+    "min_df": 3,
+    "max_df": 0.999,
+    "C": 2.0,
+    "class_weight": {
+      "opt": 1.0,
+      "not_opt": 3.0,
+      "opt_price": 20.0,
+      "opt_ostatki": 30.0
+    },
+    "random_state": 42
+  }
+}
